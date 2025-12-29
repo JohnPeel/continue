@@ -7,7 +7,7 @@ import { ContinueError, ContinueErrorReason } from "../../util/errors";
 
 export function resolveLsToolDirPath(dirPath: string | undefined) {
   if (!dirPath || dirPath === ".") {
-    return "/";
+    return "./";
   }
   // Don't strip leading slash from absolute paths - let the resolver handle it
   if (dirPath.startsWith(".") && !dirPath.startsWith("./")) {
